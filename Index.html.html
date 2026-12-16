@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VHEX® · Control de Catálogo</title>
+<style>
+  :root{
+    --bg:#0f172a; --card:#1e293b; --accent:#22d3ee; --text:#e2e8f0;
+    --muted:#94a3b8; --green:#4ade80; --amber:#fbbf24;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+       background:var(--bg);color:var(--text);padding:24px;line-height:1.5}
+  header{display:flex;justify-content:space-between;align-items:center;
+         flex-wrap:wrap;gap:12px;margin-bottom:24px}
+  .brand{font-weight:700;font-size:1.25rem}
+  .brand span{color:var(--accent)}
+  nav a{color:var(--muted);text-decoration:none;margin-left:16px;font-size:.9rem}
+  nav a:hover{color:var(--accent)}
+  h1{font-size:1.5rem;margin:24px 0 16px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+        gap:16px;margin-bottom:24px}
+  .card{background:var(--card);border-radius:12px;padding:20px;
+        border:1px solid #334155}
+  .card h2{font-size:.8rem;text-transform:uppercase;letter-spacing:.05em;
+           color:var(--muted);margin-bottom:8px;font-weight:600}
+  .card .value{font-size:1.6rem;font-weight:700;color:var(--text)}
+  .card .sub{font-size:.85rem;color:var(--muted);margin-top:4px}
+  .positive{color:var(--green)}
+  .warn{color:var(--amber)}
+  .filters{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:24px}
+  .filter{background:var(--card);border:1px solid #334155;border-radius:8px;
+          padding:10px 14px;font-size:.85rem;color:var(--text);min-width:160px}
+  .filter label{display:block;font-size:.7rem;color:var(--muted);
+                text-transform:uppercase;margin-bottom:2px}
+  .search{flex:1;min-width:240px}
+  .search input{background:var(--card);border:1px solid #334155;color:var(--text);
+                padding:10px 14px;border-radius:8px;width:100%;font-size:.9rem}
+  footer{margin-top:40px;font-size:.75rem;color:var(--muted);text-align:center}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="brand">VHEX<span>®</span> / Control de Catálogo</div>
+  <nav>
+    <a href="#">Exportar XLSX</a>
+    <a href="#">Exportar CSV</a>
+    <a href="#">Cerrar sesión</a>
+  </nav>
+</header>
+
+<h1>Panel de Control</h1>
+
+<section class="grid">
+  <div class="card">
+    <h2>Inversión Mercancía (Costo)</h2>
+    <div class="value">$60.112.777</div>
+    <div class="sub">17.882 u. activas (máx. 100/prod.)</div>
+  </div>
+
+  <div class="card">
+    <h2>Valorización Venta (Retail)</h2>
+    <div class="value">$109.286.180</div>
+    <div class="sub positive">Utilidad bruta est.: +$49.173.403</div>
+  </div>
+
+  <div class="card">
+    <h2>Margen Promedio Est.</h2>
+    <div class="value">45,0%</div>
+    <div class="sub">Meta comercial: 45%</div>
+  </div>
+
+  <div class="card">
+    <h2>Productos / SKUs Activos</h2>
+    <div class="value">728 / 1.009</div>
+    <div class="sub warn">Sin stock: 334 SKU(s)</div>
+  </div>
+</section>
+
+<h1>Acciones Rápidas</h1>
+<section class="grid">
+  <div class="card">Editor Masivo</div>
+  <div class="card">Pedidos y Clientes</div>
+  <div class="card">Análisis y Rendimiento</div>
+  <div class="card">Exportar / Importar (XLSX · CSV)</div>
+  <div class="card">Nuevo Producto / SKU</div>
+</section>
+
+<h1>Logística · Georreferenciación Santiago RM</h1>
+
+<section class="filters">
+  <div class="filter">
+    <label>Fecha de despacho</label>
+    Todas las fechas
+  </div>
+  <div class="filter">
+    <label>Transporte / Courier</label>
+    Todos los transportes
+  </div>
+  <div class="filter">
+    <label>Estado de salida</label>
+    Pendientes de despacho
+  </div>
+  <div class="filter search">
+    <label>Buscar orden, comuna o conductor</label>
+    <input type="text" placeholder="VX-12345, Providencia, conductor...">
+  </div>
+</section>
+
+<section class="card">
+  <h2>Mapa de entregas</h2>
+  <div class="value">0 en Santiago</div>
+  <ul style="list-style:none;margin-top:12px;font-size:.9rem;color:var(--muted)">
+    <li>● Seleccionado</li>
+    <li>● Por asignar</li>
+    <li>● Con conductor</li>
+    <li>● Despachado</li>
+  </ul>
+  <p class="sub" style="margin-top:12px">
+    Zonas: Aeropuerto · Internacional · Arturo Merino Benítez
+  </p>
+</section>
+
+<footer>© VHEX® 2026 · Documento de uso interno</footer>
+
+</body>
+</html>
